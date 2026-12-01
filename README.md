@@ -5,10 +5,30 @@
 
 ## Выпущенные релизы
 
-| Проект | Платформа | Описание | Ссылки |
-| :--- | :---: | :--- | :--- |
-| **Multi-Monitor Tray Dimmer** | Windows | Лёгкая нативная утилита в трее (Rust, ~155 КБ) для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + оверлей и глобальным хоткеям. | [Репозиторий](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer) · [Скачать (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest) |
-| **Дневник ИИ / AI Diary** | Android | 100% офлайн личный дневник со встроенной локальной нейросетью (`llama.cpp` / `fllama`), голосовым вводом, скрытием личного текста/фото, календарём, режимом «Архивариус» и ZIP-бэкапами (RU/EN). | [Репозиторий](https://github.com/DiM-SoTiS/dnevnik-ii) · [Скачать (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest) |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="24%">Проект</th>
+      <th align="center" width="11%">Платформа</th>
+      <th align="left" width="47%">Описание</th>
+      <th align="left" width="18%">Ссылки</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Multi&#8209;Monitor&nbsp;Tray&nbsp;Dimmer</strong></td>
+      <td align="center">Windows</td>
+      <td>Лёгкая нативная утилита в трее (Rust, ~155 КБ) для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + оверлей и глобальным хоткеям.</td>
+      <td><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer">Репозиторий</a><br><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest">Скачать (.exe)</a></td>
+    </tr>
+    <tr>
+      <td><strong>Дневник&nbsp;ИИ&nbsp;/&nbsp;AI&nbsp;Diary</strong></td>
+      <td align="center">Android</td>
+      <td>100% офлайн личный дневник со встроенной локальной нейросетью (<code>llama.cpp</code> / <code>fllama</code>), голосовым вводом, скрытием личного текста/фото, календарём, режимом «Архивариус» и ZIP-бэкапами (RU/EN).</td>
+      <td><a href="https://github.com/DiM-SoTiS/dnevnik-ii">Репозиторий</a><br><a href="https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest">Скачать (.apk)</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
