@@ -8,6 +8,7 @@
 | Проект | Платформа | Версия | Описание | Ссылки |
 | :--- | :---: | :---: | :--- | :--- |
 | **Multi-Monitor Tray Dimmer** | Windows | `v1.0.2` | Лёгкая нативная утилита в трее (Rust, ~155 КБ) для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + оверлей и глобальным хоткеям. | [Репозиторий](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer) · [Скачать (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest) |
+| **Дневник ИИ / AI Diary** | Android | `v1.0.0` | 100% офлайн личный дневник со встроенной локальной нейросетью (`llama.cpp` / `fllama`), голосовым вводом, скрытием личного текста/фото, календарём, режимом «Архивариус» и ZIP-бэкапами (RU/EN). | [Репозиторий](https://github.com/DiM-SoTiS/dnevnik-ii) · [Скачать (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest) |
 
 ---
 
