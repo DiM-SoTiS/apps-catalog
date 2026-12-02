@@ -13,10 +13,10 @@
     "id": "dnevnik-ii",
     "name": "Дневник ИИ / AI Diary",
     "platform": "Android",
-    "version": "v1.0.0",
+    "version": "v1.1.0",
     "description": "100% офлайн личный дневник со встроенной локальной нейросетью (llama.cpp / fllama), голосовым вводом, скрытием личного текста/фото, календарём, режимом «Архивариус» и ZIP-бэкапами (RU/EN).",
     "repoUrl": "https://github.com/DiM-SoTiS/dnevnik-ii",
     "releaseUrl": "https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest",
-    "releasedAt": "2026-12-01"
+    "releasedAt": "2026-12-02"
   }
 ]
