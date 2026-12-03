@@ -1,34 +1,39 @@
-# DiM-SoTiS // Каталог утилит и приложений (Windows & Android)
+<p>
+  <a href="#dim-sotis--каталог-утилит-и-приложений"><strong>Русский</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#dim-sotis--apps--utilities-catalog"><strong>English</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://dim-sotis.github.io/apps-catalog/"><strong>Открыть веб-витрину (удобно с телефона) ↗</strong></a>
+</p>
 
-Общий открытый каталог всех выпущенных нами бесплатных утилит и приложений для **Windows** и **Android**.  
+# DiM-SoTiS // Каталог утилит и приложений
+
+Открытый каталог бесплатных утилит и приложений для **Windows** и **Android**.  
 У каждого проекта — свой публичный репозиторий с исходным кодом, подробным описанием и готовой сборкой (`.exe` / `.apk`) в GitHub Releases.
+
+> **Удобный просмотр с телефона и ПК:** [dim-sotis.github.io/apps-catalog](https://dim-sotis.github.io/apps-catalog/) — адаптивная витрина со скриншотами, фильтром по платформам и прямыми кнопками скачивания.
 
 ## Выпущенные релизы
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="24%">Проект</th>
-      <th align="center" width="11%">Платформа</th>
-      <th align="left" width="47%">Описание</th>
-      <th align="left" width="18%">Ссылки</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Multi&#8209;Monitor&nbsp;Tray&nbsp;Dimmer</strong></td>
-      <td align="center">Windows</td>
-      <td>Лёгкая нативная утилита в трее (Rust, ~155 КБ) для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + оверлей и глобальным хоткеям.</td>
-      <td><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer">Репозиторий</a><br><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest">Скачать (.exe)</a></td>
-    </tr>
-    <tr>
-      <td><strong>Дневник&nbsp;ИИ&nbsp;/&nbsp;AI&nbsp;Diary</strong></td>
-      <td align="center">Android</td>
-      <td>100% офлайн личный дневник со встроенной локальной нейросетью (<code>llama.cpp</code> / <code>fllama</code>), голосовым вводом, скрытием личного текста/фото, календарём, режимом «Архивариус» и ZIP-бэкапами (RU/EN).</td>
-      <td><a href="https://github.com/DiM-SoTiS/dnevnik-ii">Репозиторий</a><br><a href="https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest">Скачать (.apk)</a></td>
-    </tr>
-  </tbody>
-</table>
+### Multi-Monitor Tray Dimmer
+`Windows` · `Rust` · `~155 КБ` · `DDC/CI`
+
+Лёгкая нативная утилита в трее для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + программный оверлей и глобальные хоткеи.
+
+- **[Скачать (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer)**
+
+---
+
+### Дневник ИИ / AI Diary
+`Android` · `100% Офлайн` · `Локальный ИИ` · `RU / EN`
+
+Личный дневник со встроенной локальной нейросетью (`llama.cpp` / `fllama`), голосовым вводом, скрытием личного текста и фото как в Telegram, мгновенным локальным поиском, режимом «Архивариус» и ZIP-бэкапами.
+
+- **[Скачать (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/DiM-SoTiS/dnevnik-ii)**
+
+---
 
 ## Поддержать проект
 
@@ -42,37 +47,34 @@
 
 ---
 
-# DiM-SoTiS // Apps & Utilities Catalog (Windows & Android)
+# DiM-SoTiS // Apps & Utilities Catalog
 
-A public catalog of all our free, open-source apps and utilities for **Windows** and **Android**.  
+A public catalog of free, open-source apps and utilities for **Windows** and **Android**.  
 Each project has its own public repository with full source code, documentation, and ready-to-use builds (`.exe` / `.apk`) in GitHub Releases.
+
+> **Mobile & desktop storefront:** [dim-sotis.github.io/apps-catalog](https://dim-sotis.github.io/apps-catalog/) — responsive showcase with screenshots, platform filters, and direct download buttons.
 
 ## Releases
 
-<table>
-  <thead>
-    <tr>
-      <th align="left" width="24%">Project</th>
-      <th align="center" width="11%">Platform</th>
-      <th align="left" width="47%">Description</th>
-      <th align="left" width="18%">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Multi&#8209;Monitor&nbsp;Tray&nbsp;Dimmer</strong></td>
-      <td align="center">Windows</td>
-      <td>Lightweight native Windows tray utility (Rust, ~155 KB) for per-monitor &amp; synced brightness dimming via DDC/CI, software overlay, and global hotkeys.</td>
-      <td><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer">Repository</a><br><a href="https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest">Download (.exe)</a></td>
-    </tr>
-    <tr>
-      <td><strong>AI&nbsp;Diary&nbsp;/&nbsp;Дневник&nbsp;ИИ</strong></td>
-      <td align="center">Android</td>
-      <td>100% offline personal diary powered by on-device local LLMs (<code>llama.cpp</code> / <code>fllama</code>), with voice dictation, hidden text &amp; blurred photos, calendar, Archivist Q&amp;A, and local ZIP backups (RU/EN).</td>
-      <td><a href="https://github.com/DiM-SoTiS/dnevnik-ii">Repository</a><br><a href="https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest">Download (.apk)</a></td>
-    </tr>
-  </tbody>
-</table>
+### Multi-Monitor Tray Dimmer
+`Windows` · `Rust` · `~155 KB` · `DDC/CI`
+
+Lightweight native Windows tray utility for per-monitor and synced brightness dimming via DDC/CI, software overlay, and global hotkeys.
+
+- **[Download (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest)**
+- **[Repository & screenshots](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer)**
+
+---
+
+### AI Diary / Дневник ИИ
+`Android` · `100% Offline` · `On-device AI` · `RU / EN`
+
+100% offline personal diary powered by on-device local LLMs (`llama.cpp` / `fllama`), with voice dictation, Telegram-style hidden text & blurred photos, instant local search, Archivist Q&A, and local ZIP backups.
+
+- **[Download (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest)**
+- **[Repository & screenshots](https://github.com/DiM-SoTiS/dnevnik-ii)**
+
+---
 
 ## Support & Donate
 
