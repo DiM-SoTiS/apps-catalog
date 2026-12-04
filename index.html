@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DiM-SoTiS — Каталог приложений и утилит</title>
-  <meta name="description" content="Открытый каталог бесплатных утилит и приложений DiM-SoTiS для Windows и Android.">
+  <title>88 — Каталог приложений и утилит</title>
+  <meta name="description" content="Открытый каталог бесплатных утилит и приложений 88 для Windows и Android.">
   <style>
     :root {
       --bg: #0b0e18;
@@ -537,9 +537,9 @@
   <div class="container">
     <header>
       <div class="topbar">
-        <a class="brand" href="https://github.com/DiM-SoTiS/apps-catalog" target="_blank" rel="noopener">
+        <a class="brand" href="https://github.com/88888x88888x88888-ops/apps-catalog" target="_blank" rel="noopener">
           <span class="brand-dot"></span>
-          <span>DiM-SoTiS // Apps</span>
+          <span>88 // Apps</span>
         </a>
         <div class="controls">
           <button type="button" class="pill-btn" id="langBtn" aria-label="Switch language">RU | EN</button>
@@ -560,8 +560,8 @@
       <div class="footer-text" id="footerText">Все приложения бесплатны и с открытым исходным кодом.</div>
       <div class="footer-links">
         <a class="footer-link" id="donateLink" href="https://yoomoney.ru/fundraise/1LP6PQKIMJN.261125" target="_blank" rel="noopener">Поддержать (ЮMoney)</a>
-        <a class="footer-link" id="issueLink" href="https://github.com/DiM-SoTiS/apps-catalog/issues" target="_blank" rel="noopener">Предложить идею</a>
-        <a class="footer-link" id="githubLink" href="https://github.com/DiM-SoTiS/apps-catalog" target="_blank" rel="noopener">GitHub</a>
+        <a class="footer-link" id="issueLink" href="https://github.com/88888x88888x88888-ops/apps-catalog/issues" target="_blank" rel="noopener">Предложить идею</a>
+        <a class="footer-link" id="githubLink" href="https://github.com/88888x88888x88888-ops/apps-catalog" target="_blank" rel="noopener">GitHub</a>
       </div>
     </footer>
   </div>
@@ -573,22 +573,40 @@
   <script>
     const FALLBACK_CATALOG = [
       {
+        id: "pinshot",
+        name: "PinShot",
+        nameEn: "PinShot",
+        platform: "Windows",
+        version: "v1.1.3",
+        tagsRu: ["Windows", "Rust", "Win+Shift+S", "RU / EN"],
+        tagsEn: ["Windows", "Rust", "Win+Shift+S", "RU / EN"],
+        description: "Нативная утилита в трее для переименования скриншотов Win+Shift+S по активному окну и быстрых аннотаций в оформлении полупрозрачного матового стекла.",
+        descriptionEn: "Native Windows tray utility for window-aware Win+Shift+S screenshot renaming and quick annotations with a frosted translucent acrylic UI.",
+        downloadLabelRu: "Скачать (.zip)",
+        downloadLabelEn: "Download (.zip)",
+        screenshotRu: "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-ru.png",
+        screenshotEn: "https://raw.githubusercontent.com/88888x88888x88888-ops/pinshot/main/assets/screenshot-settings-en.png",
+        repoUrl: "https://github.com/88888x88888x88888-ops/pinshot",
+        releaseUrl: "https://github.com/88888x88888x88888-ops/pinshot/releases/latest",
+        releasedAt: "2026-12-04"
+      },
+      {
         id: "multi-monitor-tray-dimmer",
         name: "Multi-Monitor Tray Dimmer",
         nameEn: "Multi-Monitor Tray Dimmer",
         platform: "Windows",
-        version: "v1.0.2",
-        tagsRu: ["Windows", "Rust", "~155 КБ", "DDC/CI"],
-        tagsEn: ["Windows", "Rust", "~155 KB", "DDC/CI"],
+        version: "v1.2.1",
+        tagsRu: ["Windows", "Rust", "~180 КБ", "DDC/CI"],
+        tagsEn: ["Windows", "Rust", "~180 KB", "DDC/CI"],
         description: "Лёгкая нативная утилита в трее для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + программный оверлей и глобальные хоткеи.",
         descriptionEn: "Lightweight native Windows tray utility for per-monitor and synced brightness dimming via DDC/CI, software overlay, and global hotkeys.",
-        downloadLabelRu: "Скачать (.exe)",
-        downloadLabelEn: "Download (.exe)",
-        screenshotRu: "https://raw.githubusercontent.com/DiM-SoTiS/multi-monitor-tray-dimmer/main/assets/screenshot-flyout.png",
-        screenshotEn: "https://raw.githubusercontent.com/DiM-SoTiS/multi-monitor-tray-dimmer/main/assets/screenshot-flyout-en.png",
-        repoUrl: "https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer",
-        releaseUrl: "https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest",
-        releasedAt: "2026-11-25"
+        downloadLabelRu: "Скачать (.zip)",
+        downloadLabelEn: "Download (.zip)",
+        screenshotRu: "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout.png",
+        screenshotEn: "https://raw.githubusercontent.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/main/assets/screenshot-flyout-en.png",
+        repoUrl: "https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer",
+        releaseUrl: "https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/releases/latest",
+        releasedAt: "2026-12-04"
       },
       {
         id: "dnevnik-ii",
@@ -602,17 +620,17 @@
         descriptionEn: "100% offline personal diary powered by on-device local LLMs (llama.cpp / fllama), with voice dictation, hidden text & blurred photos, instant local search, Archivist Q&A, and local ZIP backups.",
         downloadLabelRu: "Скачать (.apk)",
         downloadLabelEn: "Download (.apk)",
-        screenshotRu: "https://raw.githubusercontent.com/DiM-SoTiS/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
-        screenshotEn: "https://raw.githubusercontent.com/DiM-SoTiS/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
-        repoUrl: "https://github.com/DiM-SoTiS/dnevnik-ii",
-        releaseUrl: "https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest",
+        screenshotRu: "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
+        screenshotEn: "https://raw.githubusercontent.com/88888x88888x88888-ops/dnevnik-ii/main/assets/screenshots/preview_dark_light.png",
+        repoUrl: "https://github.com/88888x88888x88888-ops/dnevnik-ii",
+        releaseUrl: "https://github.com/88888x88888x88888-ops/dnevnik-ii/releases/latest",
         releasedAt: "2026-12-02"
       }
     ];
 
     const STRINGS = {
       ru: {
-        pageTitle: "DiM-SoTiS — Каталог приложений и утилит",
+        pageTitle: "88 — Каталог приложений и утилит",
         heroTitle: "Каталог утилит и приложений",
         heroSubtitle: "Бесплатные open-source программы для Windows и Android. У каждого проекта — свой репозиторий, исходный код и готовая сборка в GitHub Releases.",
         all: "Все",
@@ -624,7 +642,7 @@
         themeLight: "☀️ Светлая"
       },
       en: {
-        pageTitle: "DiM-SoTiS — Apps & Utilities Catalog",
+        pageTitle: "88 — Apps & Utilities Catalog",
         heroTitle: "Apps & Utilities Catalog",
         heroSubtitle: "Free, open-source tools for Windows and Android. Every project has its own repository, source code, and ready-to-use builds in GitHub Releases.",
         all: "All",

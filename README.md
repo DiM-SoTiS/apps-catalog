@@ -1,27 +1,37 @@
 <p>
-  <a href="#dim-sotis--каталог-утилит-и-приложений"><strong>Русский</strong></a>
+  <a href="#88--каталог-утилит-и-приложений"><strong>Русский</strong></a>
   &nbsp;·&nbsp;
-  <a href="#dim-sotis--apps--utilities-catalog"><strong>English</strong></a>
+  <a href="#88--apps--utilities-catalog"><strong>English</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://dim-sotis.github.io/apps-catalog/"><strong>Открыть веб-витрину (удобно с телефона) ↗</strong></a>
+  <a href="https://88888x88888x88888-ops.github.io/apps-catalog/"><strong>Открыть веб-витрину (удобно с телефона) ↗</strong></a>
 </p>
 
-# DiM-SoTiS // Каталог утилит и приложений
+# 88 // Каталог утилит и приложений
 
 Открытый каталог бесплатных утилит и приложений для **Windows** и **Android**.  
-У каждого проекта — свой публичный репозиторий с исходным кодом, подробным описанием и готовой сборкой (`.exe` / `.apk`) в GitHub Releases.
+У каждого проекта — свой публичный репозиторий с исходным кодом, подробным описанием и готовой сборкой (`.zip` / `.exe` / `.apk`) в GitHub Releases.
 
-> **Удобный просмотр с телефона и ПК:** [dim-sotis.github.io/apps-catalog](https://dim-sotis.github.io/apps-catalog/) — адаптивная витрина со скриншотами, фильтром по платформам и прямыми кнопками скачивания.
+> **Удобный просмотр с телефона и ПК:** [88888x88888x88888-ops.github.io/apps-catalog](https://88888x88888x88888-ops.github.io/apps-catalog/) — адаптивная витрина со скриншотами, фильтром по платформам и прямыми кнопками скачивания.
 
 ## Выпущенные релизы
 
+### PinShot
+`Windows` · `Rust` · `Win+Shift+S` · `RU / EN`
+
+Нативная утилита в трее для автоматического переименования скриншотов по активному окну и быстрых аннотаций в полупрозрачном стиле Windows Acrylic.
+
+- **[Скачать (.zip)](https://github.com/88888x88888x88888-ops/pinshot/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/pinshot)**
+
+---
+
 ### Multi-Monitor Tray Dimmer
-`Windows` · `Rust` · `~155 КБ` · `DDC/CI`
+`Windows` · `Rust` · `~180 КБ` · `DDC/CI`
 
 Лёгкая нативная утилита в трее для раздельной регулировки яркости и затемнения каждого монитора по DDC/CI + программный оверлей и глобальные хоткеи.
 
-- **[Скачать (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest)**
-- **[Репозиторий и скриншоты](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer)**
+- **[Скачать (.zip)](https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer)**
 
 ---
 
@@ -30,8 +40,8 @@
 
 Личный дневник со встроенной локальной нейросетью (`llama.cpp` / `fllama`), голосовым вводом, скрытием личного текста и фото как в Telegram, мгновенным локальным поиском, режимом «Архивариус» и ZIP-бэкапами.
 
-- **[Скачать (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest)**
-- **[Репозиторий и скриншоты](https://github.com/DiM-SoTiS/dnevnik-ii)**
+- **[Скачать (.apk)](https://github.com/88888x88888x88888-ops/dnevnik-ii/releases/latest)**
+- **[Репозиторий и скриншоты](https://github.com/88888x88888x88888-ops/dnevnik-ii)**
 
 ---
 
@@ -43,26 +53,36 @@
 
 ## Предложить идею
 
-Есть задача для небольшой удобной утилиты под Windows или Android? Напишите в [Issues](https://github.com/DiM-SoTiS/apps-catalog/issues).
+Есть задача для небольшой удобной утилиты под Windows или Android? Напишите в [Issues](https://github.com/88888x88888x88888-ops/apps-catalog/issues).
 
 ---
 
-# DiM-SoTiS // Apps & Utilities Catalog
+# 88 // Apps & Utilities Catalog
 
 A public catalog of free, open-source apps and utilities for **Windows** and **Android**.  
-Each project has its own public repository with full source code, documentation, and ready-to-use builds (`.exe` / `.apk`) in GitHub Releases.
+Each project has its own public repository with full source code, documentation, and ready-to-use builds (`.zip` / `.exe` / `.apk`) in GitHub Releases.
 
-> **Mobile & desktop storefront:** [dim-sotis.github.io/apps-catalog](https://dim-sotis.github.io/apps-catalog/) — responsive showcase with screenshots, platform filters, and direct download buttons.
+> **Mobile & desktop storefront:** [88888x88888x88888-ops.github.io/apps-catalog](https://88888x88888x88888-ops.github.io/apps-catalog/) — responsive showcase with screenshots, platform filters, and direct download buttons.
 
 ## Releases
 
+### PinShot
+`Windows` · `Rust` · `Win+Shift+S` · `RU / EN`
+
+Native Windows tray utility for window-aware `Win+Shift+S` screenshot renaming and quick annotations with a frosted translucent acrylic UI.
+
+- **[Download (.zip)](https://github.com/88888x88888x88888-ops/pinshot/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/pinshot)**
+
+---
+
 ### Multi-Monitor Tray Dimmer
-`Windows` · `Rust` · `~155 KB` · `DDC/CI`
+`Windows` · `Rust` · `~180 KB` · `DDC/CI`
 
 Lightweight native Windows tray utility for per-monitor and synced brightness dimming via DDC/CI, software overlay, and global hotkeys.
 
-- **[Download (.exe)](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer/releases/latest)**
-- **[Repository & screenshots](https://github.com/DiM-SoTiS/multi-monitor-tray-dimmer)**
+- **[Download (.zip)](https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/multi-monitor-tray-dimmer)**
 
 ---
 
@@ -71,8 +91,8 @@ Lightweight native Windows tray utility for per-monitor and synced brightness di
 
 100% offline personal diary powered by on-device local LLMs (`llama.cpp` / `fllama`), with voice dictation, Telegram-style hidden text & blurred photos, instant local search, Archivist Q&A, and local ZIP backups.
 
-- **[Download (.apk)](https://github.com/DiM-SoTiS/dnevnik-ii/releases/latest)**
-- **[Repository & screenshots](https://github.com/DiM-SoTiS/dnevnik-ii)**
+- **[Download (.apk)](https://github.com/88888x88888x88888-ops/dnevnik-ii/releases/latest)**
+- **[Repository & screenshots](https://github.com/88888x88888x88888-ops/dnevnik-ii)**
 
 ---
 
@@ -84,4 +104,4 @@ All apps in this catalog are free and open-source. If our tools help you:
 
 ## Suggest an Idea
 
-Have an idea for a handy Windows or Android utility? Open an [Issue](https://github.com/DiM-SoTiS/apps-catalog/issues).
+Have an idea for a handy Windows or Android utility? Open an [Issue](https://github.com/88888x88888x88888-ops/apps-catalog/issues).
